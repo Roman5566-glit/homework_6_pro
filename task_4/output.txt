@@ -1,0 +1,2 @@
+ERROR Something failed
+ERROR Another issue

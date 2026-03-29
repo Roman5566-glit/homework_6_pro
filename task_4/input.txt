@@ -1,0 +1,4 @@
+INFO Start program
+ERROR Something failed
+INFO Continue
+ERROR Another issue
